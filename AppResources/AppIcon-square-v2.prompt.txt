@@ -1,0 +1,16 @@
+Generation mode: built-in image_gen tool
+Reference: /Users/jsoriase/Desktop/HSmd5KlWIAArIVE.jpeg (style reference)
+Output: AppResources/AppIcon-square-v2.png
+
+Use case: logo-brand
+Asset type: one finished square application icon for MarkdownReader, a native Markdown reading app for macOS.
+Primary request: Create a polished, original app icon with the soft sculpted 3D volume, rich colors and gentle highlights of the user's supplied grid of app icons.
+Input images: the attached grid is a STYLE REFERENCE only; do not reproduce the grid or any existing icon.
+Scene/backdrop: an opaque, full-bleed violet-to-indigo background, continuing uninterrupted to all four edges and all four sharp square corners, in keeping with MarkdownReader's existing violet app identity. The image itself is the icon artwork.
+Subject: a single inviting open book, centered, with thick ivory pages and a subtly visible violet book cover. A bold, beautifully formed uppercase "M" and a downward arrow together form the recognizable Markdown mark, embossed in violet on the open pages. The mark must be simple and instantly readable at small icon size. No surrounding rectangle around the Markdown mark.
+Style/medium: premium playful 3D app icon illustration, softly rounded sculpted objects, smooth satin ceramic-like surfaces, restrained depth, soft ambient occlusion and elegant highlights, similar to the supplied icon collection.
+Composition/framing: one large compact central book emblem, near-frontal and very slightly viewed from above, balanced silhouette, generous but purposeful breathing room within the icon; subject occupies about 75 percent of image width. Square 1:1 image.
+Lighting/mood: soft studio illumination from the upper left, subtle shadows directly beneath the book, friendly and refined.
+Text (verbatim): only the emblem letter "M" and the downward arrow symbol; no app name, no words.
+Constraints: The OUTER image must be a perfect filled SQUARE with SHARP 90-degree corners. Color covers the ENTIRE canvas edge to edge. No border, no outline, no frame, no rounded-square tile, no squircle, no inset icon container, no outside canvas, no transparent margins. Roundness belongs only to the central sculpted book, never to the outer canvas. Create a single production-ready icon, not a mockup or a sheet of alternatives.
+Avoid: watermark, extra decorative objects, stars, sparkles, UI, tiny text, photorealistic paper detail, clutter, overly glossy plastic, perimeter bevel or perimeter shadow.

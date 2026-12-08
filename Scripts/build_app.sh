@@ -31,7 +31,9 @@ ARCHS=("${ARCH_FLAGS[@]+"${ARCH_FLAGS[@]}"}")
 swift build -c "$CONFIG" ${ARCHS[@]+"${ARCHS[@]}"}
 BIN="$(swift build -c "$CONFIG" ${ARCHS[@]+"${ARCHS[@]}"} --show-bin-path)/MarkdownReader"
 
-if [ ! -f "$ROOT/AppResources/AppIcon.icns" ]; then
+if [ ! -f "$ROOT/AppResources/AppIcon.icns" ] \
+  || [ "$ROOT/AppResources/AppIcon-square-v2.png" -nt "$ROOT/AppResources/AppIcon.icns" ] \
+  || [ "$ROOT/Scripts/make_icon.swift" -nt "$ROOT/AppResources/AppIcon.icns" ]; then
   echo "==> Generating icon"
   swift "$ROOT/Scripts/make_icon.swift" "$ROOT/AppResources/AppIcon.iconset" >/dev/null
   iconutil -c icns "$ROOT/AppResources/AppIcon.iconset" -o "$ROOT/AppResources/AppIcon.icns"

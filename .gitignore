@@ -8,7 +8,7 @@ DerivedData/
 xcuserdata/
 *.xcuserstate
 
-## Generado por Scripts/make_icon.swift (build_app.sh lo recrea si falta)
+## Generado por Scripts/make_icon.swift a partir del PNG del icono
 AppResources/AppIcon.iconset/
 AppResources/AppIcon.icns
 
